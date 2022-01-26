@@ -2,9 +2,9 @@ Welcome to the ProjectArduinoDue wiki!
 
 The gyrometer is the CRS03-1T from Silicon Sensing for the heading angle.
 
-The inclination sensor is the BNO055 from Adafruit for the inclination angle.
+The inclinations sensor is the BNO055 from Adafruit for the inclinations angles.
 
-The motors are supplied by the motor shield and the Arduino Due board.
+The motors are supplied by the motor shield and the Arduino Due board from Arduino.
 
 The PC of control is the ASUS PC computer to compile and run the project on the Arduino IDE.
 
